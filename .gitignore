@@ -1,4 +1,12 @@
+# Ficheiros compilados
+*.exe
+*.o
+obj/
+
+# Ficheiro de dados 
+plantas.csv
+
 # Ficheiros do sistema
 .DS_Store
 Thumbs.db
-.vscode
+.vscode/
