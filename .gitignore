@@ -1,11 +1,3 @@
-# Ficheiros compilados
-*.exe
-*.o
-obj/
-
-# Ficheiro de dados (opcional - remover esta linha se quiseres versionar os dados)
-plantas.csv
-
 # Ficheiros do sistema
 .DS_Store
 Thumbs.db
